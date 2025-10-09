@@ -1590,7 +1590,7 @@ dev = [
     { name = "types-docutils", specifier = "~=0.21.0" },
     { name = "types-flask-cors", specifier = "~=5.0.0" },
     { name = "types-flask-migrate", specifier = "~=4.1.0" },
-    { name = "types-gevent", specifier = "~=24.11.0" },
+    { name = "types-gevent", specifier = "~=25.4.0" },
     { name = "types-greenlet", specifier = "~=3.1.0" },
     { name = "types-html5lib", specifier = "~=1.1.11" },
     { name = "types-jmespath", specifier = ">=1.0.2.20240106" },
@@ -6222,15 +6222,15 @@ wheels = [
 
 [[package]]
 name = "types-gevent"
-version = "24.11.0.20250401"
+version = "25.4.0.20250915"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "types-greenlet" },
     { name = "types-psutil" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f8/db/bdade74c3ba3a266eafd625377eb7b9b37c9c724c7472192100baf0fe507/types_gevent-24.11.0.20250401.tar.gz", hash = "sha256:1443f796a442062698e67d818fca50aa88067dee4021d457a7c0c6bedd6f46ca", size = 36980, upload-time = "2025-04-01T03:07:30.365Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ac/71/fb4cef272608232ba0925a5095447fd39babf532f44b33d13af615733f79/types_gevent-25.4.0.20250915.tar.gz", hash = "sha256:9681f5dccc6b1f2a60c726da3c48494a6aa6f0e05a638fdfb0cf944e13a8265a", size = 38037, upload-time = "2025-09-15T03:01:33.158Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/25/3d/c8b12d048565ef12ae65d71a0e566f36c6e076b158d3f94d87edddbeea6b/types_gevent-24.11.0.20250401-py3-none-any.whl", hash = "sha256:6764faf861ea99250c38179c58076392c44019ac3393029f71b06c4a15e8c1d1", size = 54863, upload-time = "2025-04-01T03:07:29.147Z" },
+    { url = "https://files.pythonhosted.org/packages/0c/f5/52e8298b16570f9d78ab309baa98ad082189f0883550f66f86eaa13c2c0a/types_gevent-25.4.0.20250915-py3-none-any.whl", hash = "sha256:a0d8a51d04557ac2e9e20e627ad5672f8ccdd8c84ee16b7e7f4dd02888801b2d", size = 55522, upload-time = "2025-09-15T03:01:31.808Z" },
 ]
 
 [[package]]
