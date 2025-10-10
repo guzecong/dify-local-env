@@ -106,7 +106,7 @@ class EmailRenderer(Protocol):
 
 
 class FlaskEmailRenderer:
-    """Flask-based email template renderer."""
+    """FlaSK_PLACEHOLDER email template renderer."""
 
     def render_template(self, template_path: str, **context: Any) -> str:
         """Render email template using Flask's render_template."""

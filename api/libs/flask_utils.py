@@ -15,7 +15,7 @@ def preserve_flask_contexts(
 ) -> Iterator[None]:
     """
     A context manager that handles:
-    1. flask-login's UserProxy copy
+    1. flaSK_PLACEHOLDER's UserProxy copy
     2. ContextVars copy
     3. flask_app.app_context()
 

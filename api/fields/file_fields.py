@@ -16,7 +16,7 @@ def build_upload_config_model(api_or_ns: Api | Namespace):
     """Build the upload config model for the API or Namespace.
 
     Args:
-        api_or_ns: Flask-RestX Api or Namespace instance
+        api_or_ns: FlaSK_PLACEHOLDER Api or Namespace instance
 
     Returns:
         The registered model
@@ -41,7 +41,7 @@ def build_file_model(api_or_ns: Api | Namespace):
     """Build the file model for the API or Namespace.
 
     Args:
-        api_or_ns: Flask-RestX Api or Namespace instance
+        api_or_ns: FlaSK_PLACEHOLDER Api or Namespace instance
 
     Returns:
         The registered model
@@ -59,7 +59,7 @@ def build_remote_file_info_model(api_or_ns: Api | Namespace):
     """Build the remote file info model for the API or Namespace.
 
     Args:
-        api_or_ns: Flask-RestX Api or Namespace instance
+        api_or_ns: FlaSK_PLACEHOLDER Api or Namespace instance
 
     Returns:
         The registered model
@@ -83,7 +83,7 @@ def build_file_with_signed_url_model(api_or_ns: Api | Namespace):
     """Build the file with signed URL model for the API or Namespace.
 
     Args:
-        api_or_ns: Flask-RestX Api or Namespace instance
+        api_or_ns: FlaSK_PLACEHOLDER Api or Namespace instance
 
     Returns:
         The registered model

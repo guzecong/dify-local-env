@@ -77,7 +77,7 @@ class WebsiteCrawlApiRequest:
 
     @classmethod
     def from_args(cls, args: dict) -> "WebsiteCrawlApiRequest":
-        """Create from Flask-RESTful parsed arguments."""
+        """Create from FlaSK_PLACEHOLDER parsed arguments."""
         provider = args.get("provider")
         url = args.get("url")
         options = args.get("options", {})
@@ -101,7 +101,7 @@ class WebsiteCrawlStatusApiRequest:
 
     @classmethod
     def from_args(cls, args: dict, job_id: str) -> "WebsiteCrawlStatusApiRequest":
-        """Create from Flask-RESTful parsed arguments."""
+        """Create from FlaSK_PLACEHOLDER parsed arguments."""
         provider = args.get("provider")
         if not provider:
             raise ValueError("Provider is required")
