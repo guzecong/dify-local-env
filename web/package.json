@@ -183,7 +183,7 @@
     "code-inspector-plugin": "1.2.9",
     "cross-env": "^7.0.3",
     "eslint": "^9.35.0",
-    "eslint-plugin-oxlint": "^1.6.0",
+    "eslint-plugin-oxlint": "^1.22.0",
     "eslint-plugin-react-hooks": "^5.1.0",
     "eslint-plugin-react-refresh": "^0.4.19",
     "eslint-plugin-sonarjs": "^3.0.2",
