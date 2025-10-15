@@ -1,0 +1,12 @@
+CONTAINER                REPOSITORY                      TAG                 PLATFORM            IMAGE ID            SIZE                CREATED
+docker-api-1             langgenius/dify-api             1.9.1               linux/amd64         c38936ee0149        720MB               26 hours ago
+docker-db-1              postgres                        15-alpine           linux/amd64         6bd113a3de32        109MB               26 hours ago
+docker-nginx-1           nginx                           latest              linux/amd64         3b7732505933        62.7MB              26 hours ago
+docker-plugin_daemon-1   langgenius/dify-plugin-daemon   0.3.0-local         linux/amd64         22fb3bed3803        515MB               26 hours ago
+docker-redis-1           redis                           6-alpine            linux/amd64         77697a75da9f        12.4MB              26 hours ago
+docker-sandbox-1         langgenius/dify-sandbox         0.2.12              linux/amd64         4e65e8a351a2        189MB               26 hours ago
+docker-ssrf_proxy-1      ubuntu/squid                    latest              linux/amd64         091114b5b1ff        79.3MB              26 hours ago
+docker-weaviate-1        semitechnologies/weaviate       1.19.0              linux/amd64         17a5238fcfc3        20.1MB              26 hours ago
+docker-web-1             langgenius/dify-web             1.9.1               linux/amd64         53af9883e89e        184MB               26 hours ago
+docker-worker-1          langgenius/dify-api             1.9.1               linux/amd64         c38936ee0149        720MB               26 hours ago
+docker-worker_beat-1     langgenius/dify-api             1.9.1               linux/amd64         c38936ee0149        720MB               26 hours ago

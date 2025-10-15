@@ -1,0 +1,12 @@
+NAME                     IMAGE                                       COMMAND                  SERVICE         CREATED       STATUS                 PORTS
+docker-api-1             langgenius/dify-api:1.9.1                   "/bin/bash /entrypoi…"   api             2 hours ago   Up 3 minutes           5001/tcp
+docker-db-1              postgres:15-alpine                          "docker-entrypoint.s…"   db              2 hours ago   Up 2 hours (healthy)   5432/tcp
+docker-nginx-1           nginx:latest                                "sh -c 'cp /docker-e…"   nginx           2 hours ago   Up 3 minutes           0.0.0.0:80->80/tcp, [::]:80->80/tcp, 0.0.0.0:443->443/tcp, [::]:443->443/tcp
+docker-plugin_daemon-1   langgenius/dify-plugin-daemon:0.3.0-local   "/bin/bash -c /app/e…"   plugin_daemon   2 hours ago   Up 3 minutes           0.0.0.0:5003->5003/tcp, [::]:5003->5003/tcp
+docker-redis-1           redis:6-alpine                              "docker-entrypoint.s…"   redis           2 hours ago   Up 2 hours (healthy)   6379/tcp
+docker-sandbox-1         langgenius/dify-sandbox:0.2.12              "/main"                  sandbox         2 hours ago   Up 2 hours (healthy)   
+docker-ssrf_proxy-1      ubuntu/squid:latest                         "sh -c 'cp /docker-e…"   ssrf_proxy      2 hours ago   Up 2 hours             3128/tcp
+docker-weaviate-1        semitechnologies/weaviate:1.19.0            "/bin/weaviate --hos…"   weaviate        2 hours ago   Up 2 hours             
+docker-web-1             langgenius/dify-web:1.9.1                   "/bin/sh ./entrypoin…"   web             2 hours ago   Up 3 minutes           3000/tcp
+docker-worker-1          langgenius/dify-api:1.9.1                   "/bin/bash /entrypoi…"   worker          2 hours ago   Up 3 minutes           5001/tcp
+docker-worker_beat-1     langgenius/dify-api:1.9.1                   "/bin/bash /entrypoi…"   worker_beat     2 hours ago   Up 3 minutes           5001/tcp
