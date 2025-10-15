@@ -236,3 +236,10 @@ scripts/stress-test/reports/
 .playwright-mcp/
 .serena/.env
 docker/.env
+
+# local-only (do not track)
+.env
+docker/.env
+backup/
+docker/volumes/
+*.dump
